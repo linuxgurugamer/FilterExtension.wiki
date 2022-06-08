@@ -32,9 +32,8 @@ SUBCATEGORY
 	// This field must be unique  
 	name = Ablative Heat Shields
 	
-	// the name of any image file in GameData with dimensions between 25 and 40 pixels and without  
+	// the name of any image file in GameData with dimensions 32x32 and without  
 	// the file extension  
-	// NOTE: Internal KSP limitations prevent DDS formatted images being loaded as of 1.0.4  
 	icon = Ablative_Shield
 	  
 	// FILTER type nodes form one part of the system which specifies which parts will show in a subcategory.  
